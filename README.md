@@ -1,24 +1,7 @@
-# <div align="center">Here is ✨ **CerealAxis** ✨</div>
+<div align="center">
+  <img src="./assets/metrics-overview.svg" alt="GitHub activity, repository and language statistics" width="480">
+</div>
 
 <p align="center">
-  <img src="./assets/metrics-calendar.svg" alt="Contribution calendar" width="100%">
+  <a href="https://github.com/CerealAxis/Nola-Translator">Nola Translator</a>
 </p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/metrics-languages.svg" alt="Most used languages" width="100%">
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/metrics-habits.svg" alt="Coding habits" width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/metrics-achievements.svg" alt="GitHub achievements" width="100%">
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/metrics-topics.svg" alt="Repository topics" width="100%">
-    </td>
-  </tr>
-</table>
